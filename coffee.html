@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Selection - Brewed By Sofia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="container">
+        <div class="top-bar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            Brewed By Sofia
+          </div>
+          <div>Reserve blends and single estate</div>
+        </div>
+        <nav aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="coffee.html">Coffee Selection</a>
+          <a href="equipment.html">Brewing Equipment</a>
+          <a href="events.html">Events</a>
+          <a href="offers.html">Special Offers</a>
+          <a href="cart.html">
+            Cart <span class="cart-badge" id="cart-count">0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section">
+        <div class="container">
+          <h1 class="section-title">Reserve coffee selection</h1>
+          <p class="filter-count">
+            Discover collector lots, tasting notes, and brew recommendations.
+          </p>
+          <div class="search-bar" data-aos="fade-up">
+            <span class="tag">Search</span>
+            <input
+              id="coffee-search"
+              type="text"
+              placeholder="Type tasting notes or brew method"
+              aria-label="Search coffee catalogue"
+            />
+            <span class="filter-count" id="filter-count">0 blends</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container cards">
+          <article
+            class="card"
+            data-coffee-item
+            data-name="Velvet Ember Reserve"
+            data-notes="dark cocoa toasted almond"
+            data-brew="espresso moka"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+              alt="Espresso beans"
+            />
+            <h3>Velvet Ember Reserve</h3>
+            <p>Tasting notes: dark cocoa, toasted almond.</p>
+            <p>Best brew: espresso, moka pot.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="velvet-ember"
+              data-name="Velvet Ember Reserve"
+              data-price="24.50"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article
+            class="card"
+            data-coffee-item
+            data-name="Citrus Bloom Estate"
+            data-notes="mandarin bergamot honey"
+            data-brew="pour over chemex"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1455470956270-4cbb357f96e6?auto=format&fit=crop&w=900&q=80"
+              alt="Pour over coffee"
+            />
+            <h3>Citrus Bloom Estate</h3>
+            <p>Tasting notes: mandarin, bergamot, honey.</p>
+            <p>Best brew: pour over, Chemex.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="citrus-bloom"
+              data-name="Citrus Bloom Estate"
+              data-price="26.00"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article
+            class="card"
+            data-coffee-item
+            data-name="Night Drift Noir"
+            data-notes="cacao nibs toasted sugar"
+            data-brew="cold brew"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1461988625982-7e46a099bf4f?auto=format&fit=crop&w=900&q=80"
+              alt="Cold brew"
+            />
+            <h3>Night Drift Noir</h3>
+            <p>Tasting notes: cacao nibs, toasted sugar.</p>
+            <p>Best brew: cold brew, toddy.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="night-drift"
+              data-name="Night Drift Noir"
+              data-price="25.25"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article
+            class="card"
+            data-coffee-item
+            data-name="Golden Hour Reserve"
+            data-notes="stone fruit brown sugar"
+            data-brew="aeropress"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"
+              alt="Coffee cherries"
+            />
+            <h3>Golden Hour Reserve</h3>
+            <p>Tasting notes: stone fruit, brown sugar.</p>
+            <p>Best brew: AeroPress, V60.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="golden-hour"
+              data-name="Golden Hour Reserve"
+              data-price="27.00"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article
+            class="card"
+            data-coffee-item
+            data-name="Forest Whisper Estate"
+            data-notes="pine cedar maple"
+            data-brew="french press"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1507226983735-a838615193b0?auto=format&fit=crop&w=900&q=80"
+              alt="Coffee beans"
+            />
+            <h3>Forest Whisper Estate</h3>
+            <p>Tasting notes: pine, cedar, maple.</p>
+            <p>Best brew: French press.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="forest-whisper"
+              data-name="Forest Whisper Estate"
+              data-price="25.75"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article
+            class="card"
+            data-coffee-item
+            data-name="Sunset Coast Signature"
+            data-notes="salted caramel cacao"
+            data-brew="espresso"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80"
+              alt="Latte"
+            />
+            <h3>Sunset Coast Signature</h3>
+            <p>Tasting notes: salted caramel, cacao.</p>
+            <p>Best brew: espresso, flat white.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="sunset-coast"
+              data-name="Sunset Coast Signature"
+              data-price="26.50"
+            >
+              Add to cart
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Single-origin spotlight</h2>
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <h3>Kenya Nyeri</h3>
+                <p>Blackcurrant, grapefruit, lively acidity.</p>
+                <span class="tag">Pour over</span>
+              </div>
+              <div class="swiper-slide">
+                <h3>Colombia Huila</h3>
+                <p>Caramel apple, silky body, clean finish.</p>
+                <span class="tag">Aeropress</span>
+              </div>
+              <div class="swiper-slide">
+                <h3>Ethiopia Yirgacheffe</h3>
+                <p>Floral jasmine, peach, tea-like.</p>
+                <span class="tag">Chemex</span>
+              </div>
+              <div class="swiper-slide">
+                <h3>Guatemala Huehuetenango</h3>
+                <p>Toffee, orange zest, cocoa.</p>
+                <span class="tag">V60</span>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Brewed By Sofia</strong>
+          <p>Hand-selected origins, roasted weekly.</p>
+        </div>
+        <div>
+          <strong>Need recommendations?</strong>
+          <p>Email hello@beanboutique.example</p>
+        </div>
+        <div>
+          <strong>Image sources</strong>
+          <p>Unsplash, licensed for reuse.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

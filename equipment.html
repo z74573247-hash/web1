@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brewing Equipment - Brewed By Sofia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="container">
+        <div class="top-bar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            Brewed By Sofia
+          </div>
+          <div>Brewing gear approved by baristas</div>
+        </div>
+        <nav aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="coffee.html">Coffee Selection</a>
+          <a href="equipment.html">Brewing Equipment</a>
+          <a href="events.html">Events</a>
+          <a href="offers.html">Special Offers</a>
+          <a href="cart.html">
+            Cart <span class="cart-badge" id="cart-count">0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section">
+        <div class="container">
+          <h1 class="section-title">Brewing equipment</h1>
+          <p class="filter-count">
+            Tools that make every brew more consistent and delicious.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container cards">
+          <article class="card" data-aos="fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"
+              alt="AeroPress brewer"
+            />
+            <h3>AeroPress Go</h3>
+            <p>Compact press brewer for travel and quick cups.</p>
+            <p>Tip: Use a medium grind and 90-second steep.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="aeropress-go"
+              data-name="AeroPress Go"
+              data-price="32.00"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article class="card" data-aos="fade-up" data-aos-delay="80">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+              alt="Espresso machine"
+            />
+            <h3>Linea Mini Espresso</h3>
+            <p>Home espresso with professional consistency.</p>
+            <p>Tip: Preheat for 15 minutes before pulling shots.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="linea-mini"
+              data-name="Linea Mini Espresso"
+              data-price="2499.00"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article class="card" data-aos="fade-up" data-aos-delay="160">
+            <img
+              src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=80"
+              alt="French press"
+            />
+            <h3>Glass French Press</h3>
+            <p>Rich, full-body brew for two to three cups.</p>
+            <p>Tip: Stir gently and press after four minutes.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="french-press"
+              data-name="Glass French Press"
+              data-price="38.00"
+            >
+              Add to cart
+            </button>
+          </article>
+          <article class="card" data-aos="fade-up" data-aos-delay="240">
+            <img
+              src="https://images.unsplash.com/photo-1461988625982-7e46a099bf4f?auto=format&fit=crop&w=900&q=80"
+              alt="Electric kettle"
+            />
+            <h3>Precision Pour Kettle</h3>
+            <p>Temperature-controlled kettle with gooseneck spout.</p>
+            <p>Tip: Set to 94C for balanced acidity.</p>
+            <button
+              class="button"
+              data-add-to-cart
+              data-sku="precision-kettle"
+              data-name="Precision Pour Kettle"
+              data-price="120.00"
+            >
+              Add to cart
+            </button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Gear questions?</strong>
+          <p>Book a brew consultation in-store.</p>
+        </div>
+        <div>
+          <strong>Call us</strong>
+          <p>+44 020 5555 1010</p>
+        </div>
+        <div>
+          <strong>Image sources</strong>
+          <p>Unsplash, licensed for reuse.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

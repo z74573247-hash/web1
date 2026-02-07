@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brewed By Sofia Coffee Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="container">
+        <div class="top-bar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            Brewed By Sofia
+          </div>
+          <div>Reservations 8am to 8pm</div>
+        </div>
+        <nav aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="coffee.html">Coffee Selection</a>
+          <a href="equipment.html">Brewing Equipment</a>
+          <a href="events.html">Events</a>
+          <a href="offers.html">Special Offers</a>
+          <a href="cart.html">
+            Cart <span class="cart-badge" id="cart-count">0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="container hero">
+        <div data-aos="fade-right">
+          <div class="badge">Luxury roast house, limited lots</div>
+          <h1>Brewed By Sofia: refined coffee rituals and rare origins.</h1>
+          <p>
+            A one-of-a-kind coffee salon with collector blends, couture brewing tools,
+            and private tasting sessions.
+          </p>
+          <div class="badges">
+            <span class="badge">Reserve lots</span>
+            <span class="badge">Roasted weekly</span>
+            <span class="badge">Private tastings</span>
+          </div>
+          <div class="spacer-md"></div>
+          <div class="badges">
+            <a class="button" href="coffee.html">Explore reserve blends</a>
+            <a class="button secondary" href="events.html">Book a tasting</a>
+          </div>
+        </div>
+        <div class="slideshow" data-aos="fade-left">
+          <div class="slide active">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+              alt="Fresh coffee beans in a wooden tray"
+            />
+            <div class="slide-caption">Small-lot roasts, numbered and signed.</div>
+          </div>
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1200&q=80"
+              alt="Barista pouring latte art"
+            />
+            <div class="slide-caption">Private tasting appointments by request.</div>
+          </div>
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?auto=format&fit=crop&w=1200&q=80"
+              alt="Brew equipment on a counter"
+            />
+            <div class="slide-caption">Curated tools for collectors and hosts.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid-two">
+          <div class="notice" data-aos="fade-up">
+            <h2 class="section-title">Your brew, your way</h2>
+            <p>
+              From velvet espresso to floral micro-lots, each bag includes tasting
+              notes and couture brew guidance.
+            </p>
+            <a class="button secondary" href="equipment.html">Browse curated tools</a>
+          </div>
+          <div class="notice" data-aos="fade-up" data-aos-delay="120">
+            <h2 class="section-title">Small-batch, big heart</h2>
+            <p>
+              We partner with award-winning farms and secure rare lots that are
+              roasted to order for discerning collectors.
+            </p>
+            <a class="button" href="offers.html">See concierge plans</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Collector blends</h2>
+          <div class="cards">
+            <article class="card" data-aos="zoom-in">
+              <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+                alt="Espresso shot"
+              />
+              <h3>Velvet Ember Reserve</h3>
+              <p>Dark cocoa, toasted almond, velvet finish.</p>
+              <button
+                class="button"
+                data-add-to-cart
+                data-sku="velvet-ember"
+                data-name="Velvet Ember Reserve"
+                data-price="24.50"
+              >
+                Add to cart
+              </button>
+            </article>
+            <article class="card" data-aos="zoom-in" data-aos-delay="80">
+              <img
+                src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"
+                alt="Coffee beans and roasted grounds"
+              />
+              <h3>Citrus Bloom Estate</h3>
+              <p>Mandarin, bergamot, honeyed silk.</p>
+              <button
+                class="button"
+                data-add-to-cart
+                data-sku="citrus-bloom"
+                data-name="Citrus Bloom Estate"
+                data-price="26.00"
+              >
+                Add to cart
+              </button>
+            </article>
+            <article class="card" data-aos="zoom-in" data-aos-delay="140">
+              <img
+                src="https://images.unsplash.com/photo-1461988625982-7e46a099bf4f?auto=format&fit=crop&w=900&q=80"
+                alt="Cold brew bottle"
+              />
+              <h3>Night Drift Noir</h3>
+              <p>Cold brew blend with cacao and black sugar.</p>
+              <button
+                class="button"
+                data-add-to-cart
+                data-sku="night-drift"
+                data-name="Night Drift Noir"
+                data-price="25.25"
+              >
+                Add to cart
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid-two">
+          <div class="notice" data-aos="fade-right">
+            <h2 class="section-title">Sofia Portrait Pour</h2>
+            <p>
+              Inspired by EL&EN Cafe, we offer a portrait-on-foam moment for
+              private tastings. Upload an image to preview how your custom pour
+              could look.
+            </p>
+            <div class="badges">
+              <span class="badge">Preview only</span>
+              <span class="badge">No upload stored</span>
+            </div>
+            <div class="spacer-sm"></div>
+            <label class="button secondary" for="face-upload">Choose image</label>
+            <input
+              id="face-upload"
+              class="input-file"
+              type="file"
+              accept="image/*"
+            />
+            <div class="spacer-sm"></div>
+            <div class="filter-count" id="face-filename">Demo portrait shown</div>
+            <button class="button" type="button" id="face-reset">
+              Reset to demo
+            </button>
+          </div>
+          <div data-aos="fade-left">
+            <div class="latte-lab">
+              <img
+                class="latte-cup"
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80"
+                alt="Coffee cup ready for portrait pour"
+              />
+              <img
+                class="latte-face"
+                id="face-preview"
+                data-default="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80"
+                src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80"
+                alt="Portrait overlay preview"
+              />
+              <div class="latte-ring" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid-two">
+          <div data-aos="fade-right">
+            <h2 class="section-title">Salon updates</h2>
+            <p class="filter-count">
+              Follow reserve releases and tasting announcements.
+            </p>
+            <a class="button secondary" href="events.html">Request a tasting</a>
+          </div>
+          <div data-aos="fade-left">
+            <a
+              class="twitter-timeline"
+              data-height="320"
+              href="https://twitter.com/Coffee"
+              >Tweets by Coffee</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Brewed By Sofia</strong>
+          <p>45 Roastery Lane, London</p>
+          <p>hello@beanboutique.example</p>
+        </div>
+        <div>
+          <strong>Hours</strong>
+          <p>Mon to Fri: 7am to 7pm</p>
+          <p>Sat to Sun: 8am to 6pm</p>
+        </div>
+        <div>
+          <strong>Image sources</strong>
+          <p>Unsplash, licensed for reuse.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal" id="discount-modal" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <h2>Welcome! Enjoy 10% off your first bag.</h2>
+        <p>Sign up to receive your discount code and brew tips.</p>
+        <form id="discount-form">
+          <input type="email" name="email" placeholder="Email address" required />
+          <div class="modal-actions">
+            <button class="button" type="submit">Send my code</button>
+            <button
+              class="button secondary"
+              type="button"
+              data-close-modal
+            >
+              Not now
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" aria-live="polite"></div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"
+      defer
+    ></script>
+    <script async src="https://platform.twitter.com/widgets.js"></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
